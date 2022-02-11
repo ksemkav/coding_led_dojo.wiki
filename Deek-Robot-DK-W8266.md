@@ -3,6 +3,7 @@
 ## Pinout
 
 I have A type.
+
 ![image](https://user-images.githubusercontent.com/12181700/153627361-0e80eb43-569d-4619-ab00-48f74fcb97f0.png)
 
 
