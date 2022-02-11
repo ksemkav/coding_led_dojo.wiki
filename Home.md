@@ -1,1 +1,1 @@
-Welcome to the coding_led_dojo wiki!
+Wiki with some information about ESP8266 boards.
